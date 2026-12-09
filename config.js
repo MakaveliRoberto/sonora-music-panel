@@ -1,0 +1,2 @@
+// Public identifiers only. Never put a Discord bot token, OAuth client secret or Apple signing key here.
+window.SONORA_CONFIG = {discordClientId:"1580311295037804556",googleClientId:"",spotifyClientId:"",appleDeveloperToken:""};
