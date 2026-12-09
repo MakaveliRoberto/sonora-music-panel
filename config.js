@@ -1,2 +1,2 @@
 // Public identifiers only. Never put a Discord bot token, OAuth client secret or Apple signing key here.
-window.SONORA_CONFIG = {discordClientId:"1580311295037804556",googleClientId:"",spotifyClientId:"",appleDeveloperToken:""};
+window.SONORA_CONFIG = {discordClientId:"1580311295037804556",googleClientId:"",spotifyClientId:"",appleDeveloperToken:"eyJhbGciOiJFUzI1NiIsImtpZCI6Ijc1Qk5SWTc5N04ifQ.eyJpc3MiOiJUOE5MTVM5N0hSIiwiaWF0IjoxNzk2ODQ4OTQyLCJleHAiOjE4MDQ2MjQ5NDIsIm9yaWdpbiI6WyJodHRwczovL21ha2F2ZWxpcm9iZXJ0by5naXRodWIuaW8iXX0.9nBAGwkM7uTGJNFwZredMjprCaIT8XlpomPi6ScC9SCc-ScHND8xp9Th8D3729OvqvgEJhVFLDKIHdqKqcaNsg"};
